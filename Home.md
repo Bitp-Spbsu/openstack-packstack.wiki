@@ -1,0 +1,26 @@
+# Welcome to the openstack-packstack wiki!
+
+* New options in answer file:  
+`CONFIG_CINDER_BACKEND=ceph`  
+`CONFIG_STORAGE_HOST=<IP_of_ceph_storage_node(s)>`
+
+* Modified scripts:  
+/packstack/plugins/cinder_250.py  
+/packstack/plugins/nova_300.py  
+/packstack/puppet/templates/cinder_ceph.pp  
+/packstack/puppet/templates/nova_ceph.pp  
+
+
+**! ATTENTION !**
+
+Until fix released check network and osd settings in cinder_ceph.pp:141  
+`file_line { "Append a line to /root/ceph.conf":`  
+    `path => "/root/ceph.conf",`  
+    `line =>`  
+`"osd pool default size = 1`  
+`public network = 194.44.37.0/24`  
+`cluster network = 10.1.1.0/24",`  
+`}`  
+or edit /etc/ceph.conf after installation, then do  
+`ceph-deploy --overwrite-conf config push {node-name}`  
+and restart ceph services.
