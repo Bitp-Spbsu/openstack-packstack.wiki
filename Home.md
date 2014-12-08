@@ -24,3 +24,5 @@ Until fix released check network and osd settings in cinder_ceph.pp:141
 or edit /etc/ceph.conf after installation, then do  
 `ceph-deploy --overwrite-conf config push {node-name}`  
 and restart ceph services.
+
+[How to patch RPM](https://github.com/Bitp-Spbsu/openstack-packstack/wiki/How-to-patch-RPM)
