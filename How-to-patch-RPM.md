@@ -1,4 +1,4 @@
-1. Create directory hierarchy:
+1. Create directory hierarchy:  
 `$ mkdir -p ~/src/rpm`  
 `$ cd ~/src/rpm`  
 `$ mkdir BUILD RPMS SOURCES SPECS SRPMS`  
