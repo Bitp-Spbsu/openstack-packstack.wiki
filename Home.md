@@ -11,7 +11,7 @@
 /packstack/plugins/prescript_000.py  
 /packstack/plugins/cinder_250.py  
 /packstack/plugins/nova_300.py  
-/packstack/plugins/neutron_350.py
+/packstack/plugins/neutron_350.py  
 /packstack/puppet/templates/cinder_ceph.pp  
 /packstack/puppet/templates/nova_ceph.pp  
 /packstack/puppet/templates/neutron_ml2_options.pp  
